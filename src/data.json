@@ -1,3 +1,4 @@
+
 {
     "books": [
         {
@@ -17,12 +18,150 @@
             "author": "Eric Matthes",
             "genre": "Programming",
             "isbn": "9781593279288"
+        },
+        {
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "genre": "Self-Help",
+            "isbn": "9780735211292"
+        },
+        {
+            "title": "Rich Dad Poor Dad",
+            "author": "Robert T. Kiyosaki",
+            "genre": "Finance",
+            "isbn": "9781612680194"
+        },
+        {
+            "title": "The Power of Habit",
+            "author": "Charles Duhigg",
+            "genre": "Self-Help",
+            "isbn": "9780812981605"
+        },
+        {
+            "title": "Deep Work",
+            "author": "Cal Newport",
+            "genre": "Productivity",
+            "isbn": "9781455586691"
+        },
+        {
+            "title": "Ikigai",
+            "author": "Hector Garcia and Francesc Miralles",
+            "genre": "Self-Help",
+            "isbn": "9780143130727"
+        },
+        {
+            "title": "The 5 AM Club",
+            "author": "Robin Sharma",
+            "genre": "Self-Help",
+            "isbn": "9781443456623"
+        },
+        {
+            "title": "Think and Grow Rich",
+            "author": "Napoleon Hill",
+            "genre": "Self-Help",
+            "isbn": "9781585424337"
+        },
+        {
+            "title": "Clean Code",
+            "author": "Robert C. Martin",
+            "genre": "Programming",
+            "isbn": "9780132350884"
+        },
+        {
+            "title": "The Pragmatic Programmer",
+            "author": "Andrew Hunt and David Thomas",
+            "genre": "Programming",
+            "isbn": "9780135957059"
+        },
+        {
+            "title": "Harry Potter and the Philosopher's Stone",
+            "author": "J. K. Rowling",
+            "genre": "Fantasy",
+            "isbn": "9780747532699"
+        },
+        {
+            "title": "The Fault in Our Stars",
+            "author": "John Green",
+            "genre": "Romance",
+            "isbn": "9780142424179"
+        },
+        {
+            "title": "The Guide",
+            "author": "R. K. Narayan",
+            "genre": "Fiction",
+            "isbn": "9780143039648"
+        },
+        {
+            "title": "The Discovery of India",
+            "author": "Jawaharlal Nehru",
+            "genre": "History",
+            "isbn": "9780143031031"
+        },
+        {
+            "title": "1984",
+            "author": "George Orwell",
+            "genre": "Dystopian Fiction",
+            "isbn": "9780451524935"
+        },
+        {
+            "title": "To Kill a Mockingbird",
+            "author": "Harper Lee",
+            "genre": "Classic Fiction",
+            "isbn": "9780060935467"
+        },
+        {
+            "title": "The Hobbit",
+            "author": "J. R. R. Tolkien",
+            "genre": "Fantasy",
+            "isbn": "9780547928227"
+        },
+        {
+            "title": "Introduction to Algorithms",
+            "author": "Thomas H. Cormen",
+            "genre": "Computer Science",
+            "isbn": "9780262046305"
         }
     ],
     "members": [
         {
             "name": "Demo Member",
             "email": "member@example.com"
+        },
+        {
+            "name": "moksha",
+            "email": "moksha@gmail.com"
+        },
+        {
+            "name": "Praveen",
+            "email": "praveen@gmail.com"
+        },
+        {
+            "name": "Rahul",
+            "email": "rahul@gmail.com"
+        },
+        {
+            "name": "Priya",
+            "email": "priya@gmail.com"
+        },
+        {
+            "name": "Sanjay",
+            "email": "sanjay@gmail.com"
+        },
+        {
+            "name": "Anjali",
+            "email": "anjali@gmail.com"
+        },
+        {
+            "name": "Kiran",
+            "email": "kiran@gmail.com"
+        },
+        {
+            "name": "Sneha",
+            "email": "sneha@gmail.com"
+        },
+        {
+            "name": "Arjun",
+            "email": "arjun@gmail.com"
         }
     ],
     "loans": []
